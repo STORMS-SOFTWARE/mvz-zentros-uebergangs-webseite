@@ -13,18 +13,29 @@
           bei MVZ - ZenTrOS GbR
         </h1>
       </div>
+      {{-- Umzugshinweis zum neuen Standort ab 04.01.2027 --}}
+      <h2 class="mb-30">Ab 4. Januar 2027: Sprechstunden am neuen Standort in Ratheim</h2>
       <p>
-        Liebe Patientinnen und Patienten, <br>
-        wir freuen uns darauf, Ihnen zukünftig ganzheitliche Traumatologie, Orthopädie und Schmerzmedizin in völlig neu gedachten Konzepten anbieten zu können.
+        Liebe Patientinnen und Patienten,
       </p>
       <p>
-        Dazu werden unsere Standorte Hückelhoven, Vielhauerweg 1 sowie Wegberg, Antoniusweg 4 voraussichtlich ab dem 4. Quartal an einem gemeinsamen und hochmodernen Standort zusammengeführt werden.
+        ab Montag, dem 4. Januar 2027, finden Ihre Termine in der Orthopädie bei Anja Schmitz und Dr. med. Arnd von den Driesch sowie in der Schmerzmedizin bei Klaus H. Längler an unserem gemeinsamen Standort statt:
       </p>
       <p>
-        Sie finden uns zukünftig in Hückelhoven Ratheim, Millicher Straße 22.
+        <strong>MVZ ZenTrOS</strong><br>
+        Millicher Straße 22<br>
+        41836 Hückelhoven-Ratheim
       </p>
       <p>
-        Bis zu diesem Zeitpunkt sind wir weiterhin wie gewohnt erreichbar:
+        Bitte kommen Sie für Termine ab diesem Datum direkt zum neuen Standort. Für Terminvereinbarungen bleiben die bisherigen Telefonnummern unverändert:
+      </p>
+      <p>
+        Orthopädie: 02433 918861<br>
+        Schmerzmedizin bei Klaus H. Längler: 02434 9933293
+      </p>
+      {{-- Einleitung zu den bisherigen Standorten, nach dem Umzug entfernen --}}
+      <p>
+        Bis zum 3. Januar 2027 sind wir weiterhin wie gewohnt erreichbar:
       </p>
     </div>
   </div>
