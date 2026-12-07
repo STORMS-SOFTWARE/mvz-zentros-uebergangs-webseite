@@ -23,15 +23,15 @@
       </p>
       <p>
         <strong>MVZ ZenTrOS</strong><br>
-        Millicher Straße 22<br>
-        41836 Hückelhoven-Ratheim
+        <strong>Millicher Straße 22</strong><br>
+          <strong>41836 Hückelhoven-Ratheim</strong>
       </p>
       <p>
         Bitte kommen Sie für Termine ab diesem Datum direkt zum neuen Standort. Für Terminvereinbarungen bleiben die bisherigen Telefonnummern unverändert:
       </p>
       <p>
-        Orthopädie: 02433 918861<br>
-        Schmerzmedizin bei Klaus H. Längler: 02434 9933293
+        <strong>Orthopädie</strong>: 02433 918861<br>
+        <strong>Schmerzmedizin bei Klaus H. Längler</strong>: 02434 9933293
       </p>
       {{-- Einleitung zu den bisherigen Standorten, nach dem Umzug entfernen --}}
       <p>
