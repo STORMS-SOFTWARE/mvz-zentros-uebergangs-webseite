@@ -33,47 +33,12 @@
         <strong>Orthopädie</strong>: 02433 918861<br>
         <strong>Schmerzmedizin bei Klaus H. Längler</strong>: 02434 9933293
       </p>
-      {{-- Einleitung zu den bisherigen Standorten, nach dem Umzug entfernen --}}
+      {{-- Hinweis zur Schließung der alten Standorte, nach dem Umzug entfernen --}}
       <p>
-        Bis zum 3. Januar 2027 sind wir weiterhin wie gewohnt erreichbar:
+        Ab dem 10.12.26 schließen die Praxen an den alten Standorten wegen Umzug.
       </p>
-    </div>
-  </div>
-
-  <div class="row">
-    <div class="col-md-6">
-      @md(true)
-      **Standort Hückelhoven**
-      Frau Anja Schmitz, Fachärztin für Orthopädie und Unfallchirurgie
-      Herr Dr. med. Arnd von den Driesch, Facharzt für Orthopädie und Unfallchirurgie
-      Spezielle orthopädische Chirurgie,
-      Akupunktur, Manuelle Medizin,
-      EROP Diplom Osteopathie
-
-      Vielhauerweg 1
-      41836 Hückelhoven
-      Tel: 02433-918861
-      Fax: 02433-918863
-      E-Mail: @_spaspa(orthopaedie)
-      @endmd
-    </div>
-    <div class="col-md-6">
-      @md(true)
-      **Standort Wegberg**
-      Herr Klaus H. Längler,
-      Facharzt für Anästhesie (angestellt)
-      Spezielle Schmerztherapie, Akupunktur, Palliativmedizin und Sportmedizin
-
-      Antoniusweg 4
-      41844 Wegberg
-      Tel: 02434 9933293
-      Fax: 02434 9933294
-      E-Mail: @_spaspa(schmerzmedizin)
-      @endmd
-    </div>
-    <div class="col-12">
       <p>
-        Ihr Team des MVZ ZenTrOS
+        Wir bitten darum, bis zum 9.12.2026 alle bestellten Formulare abzuholen.
       </p>
     </div>
   </div>
